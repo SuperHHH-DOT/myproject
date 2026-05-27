@@ -1,0 +1,9 @@
+# 排除不需要打包进 Docker 的文件
+node_modules/
+.git/
+.gitignore
+dist/
+*.md
+!CLAUDE.md
+.env.local
+.env.*.local

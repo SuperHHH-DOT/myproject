@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gcc --version)",
+      "Read(//c/msys64/mingw64/include/**)",
+      "Read(//c/msys64/ucrt64/include/**)",
+      "Bash(cmd /c build.bat)",
+      "Bash(gcc simple_backend.c room_context.c utils.c ai_bridge.c auth.c db.c sqlite3.c cJSON.c -lcurl -lws2_32 -lpthread -o coc7e_backend.exe)",
+      "Bash(gcc -fsyntax-only simple_backend.c room_context.c utils.c ai_bridge.c auth.c db.c sqlite3.c cJSON.c)",
+      "Bash(npx tsc *)",
+      "Bash(npm test *)",
+      "Bash(gcc -fsyntax-only simple_backend.c room_context.c utils.c ai_bridge.c auth.c db.c sqlite3.c cJSON.c config_loader.c)",
+      "Bash(cd \"/d/coc/coc7e_backend\" && grep -n '\\\\bprintf\\(' simple_backend.c | grep -v 'snprintf\\\\|fprintf')",
+      "Read(//d/d/coc/coc7e_backend/**)",
+      "Bash(gcc -fsyntax-only simple_backend.c room_context.c utils.c ai_bridge.c auth.c db.c sqlite3.c cJSON.c config_loader.c logger.c)",
+      "Bash(awk '/^\\\\/\\\\* =+/{section=$0; start=NR; if\\(prev_section\\) print prev_start, start-prev_start, prev_section} /^\\\\/\\\\* =+/{prev_section=$0; prev_start=NR} END{print prev_start, NR-prev_start+1, prev_section}' \"d:/trpg-coc Projects/ai-trpg-new/src/index.css\")",
+      "Bash(node -e \"const p=require\\('./package.json'\\); console.log\\('tailwind:', p.devDependencies?.tailwindcss || p.dependencies?.tailwindcss\\)\")",
+      "Bash(sqlite3 coc_data.db \"SELECT * FROM rooms;\")",
+      "Bash(sqlite3 coc_data.db \".schema rooms\")",
+      "Bash(mv coc_data.db coc_data.db.bak)",
+      "Bash(gcc -o coc7e_backend.exe simple_backend.c room_context.c utils.c ai_bridge.c auth.c db.c sqlite3.c cJSON.c config_loader.c logger.c -L. -lcurl -lws2_32 -lpthread)",
+      "Bash(./coc7e_backend.exe)",
+      "Read(//c/Users/对不/.claude/plans/**)",
+      "Bash(gcc -o test_utils.exe test_utils.c ../utils.c -I.. -Wall)",
+      "Bash(./test_utils.exe)",
+      "Bash(gcc -o test_game_actions.exe test_game_actions.c ../game_actions.c ../ai_bridge.c ../cJSON.c ../utils.c ../logger.c ../config_loader.c ../room_context.c ../db.c ../sqlite3.c -I.. -lcurl -lws2_32 -lpthread)",
+      "Bash(./test_game_actions.exe)",
+      "Bash(gcc -o test_game_actions.exe test_game_actions.c ../game_actions.c ../cJSON.c ../utils.c -I..)",
+      "Bash(gcc -o coc7e_backend.exe simple_backend.c room_context.c utils.c ai_bridge.c auth.c db.c sqlite3.c cJSON.c config_loader.c logger.c game_actions.c -L. -lcurl -lws2_32 -lpthread)",
+      "Bash(gcc -o test_utils.exe test_utils.c ../utils.c -I..)"
+    ],
+    "additionalDirectories": [
+      "D:\\coc\\coc7e_backend"
+    ]
+  }
+}
